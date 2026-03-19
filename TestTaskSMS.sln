@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmsTest.Client", "SmsTest.Client\SmsTest.Client.csproj", "{042A5781-357F-45D2-918C-671033296A07}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmsTest.ConsoleApp", "SmsTest.ConsoleApp\SmsTest.ConsoleApp.csproj", "{B1835C1B-0AE8-49F7-94E1-AAA487EFB66E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmsTest.WpfApp", "SmsTest.WpfApp\SmsTest.WpfApp.csproj", "{6FBC3A15-A671-433D-8E4B-E36A2919D888}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{042A5781-357F-45D2-918C-671033296A07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{042A5781-357F-45D2-918C-671033296A07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{042A5781-357F-45D2-918C-671033296A07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{042A5781-357F-45D2-918C-671033296A07}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1835C1B-0AE8-49F7-94E1-AAA487EFB66E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1835C1B-0AE8-49F7-94E1-AAA487EFB66E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1835C1B-0AE8-49F7-94E1-AAA487EFB66E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1835C1B-0AE8-49F7-94E1-AAA487EFB66E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6FBC3A15-A671-433D-8E4B-E36A2919D888}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6FBC3A15-A671-433D-8E4B-E36A2919D888}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6FBC3A15-A671-433D-8E4B-E36A2919D888}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6FBC3A15-A671-433D-8E4B-E36A2919D888}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
